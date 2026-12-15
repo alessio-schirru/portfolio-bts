@@ -199,3 +199,44 @@ footer p {
     text-align: left;
   }
 }
+
+/* ----- Formulaire de contact ----- */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 500px;
+}
+
+.formulaire label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.formulaire input,
+.formulaire textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1em;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+  outline: 2px solid #2c3e50;
+  border-color: #2c3e50;
+}
+
+.formulaire button {
+  align-self: flex-start;
+  margin-top: 12px;
+  border: none;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+/* Champ anti-robot caché */
+.cache {
+  display: none;
+}
